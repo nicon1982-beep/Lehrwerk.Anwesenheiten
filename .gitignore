@@ -1,0 +1,27 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.csproj.user
+
+# Build-Dateien
+**/bin/
+**/obj/
+**/Debug/
+**/Release/
+
+# NuGet-Pakete
+packages/
+
+# Signaturschlüssel
+*.pfx
+
+# Produktive Teilnehmerdaten
+daten.json
+
+# Generierte PDF-Dateien
+*.pdf
+
+# Temporäre Dateien
+*.tmp
+*.log
