@@ -40,6 +40,8 @@ Version 1.0: bestehendes, funktionsfähiges Werkzeug. Die Einzel- und Sammel-PDF
 
 ## Nutzung und Rechte
 
-Dieses Repository ist derzeit privat. Eine Freigabe zur öffentlichen Weiterverwendung oder eine Open-Source-Lizenz wurde nicht festgelegt. Vor einer Veröffentlichung oder Lizenzvergabe sind die entsprechenden Nutzungsrechte zu klären.
+Der selbst entwickelte Programmquellcode ist unter der **MIT-Lizenz** freigegeben. **Nicht mitlizenziert** sind der Name und die Kennzeichen der Lehrwerk GmbH, das Lehrwerk-Logo, Bytey sowie sonstige eingebettete Bilder und Icons. Diese Elemente dürfen nicht ohne gesonderte Berechtigung für andere Projekte übernommen werden. Wer das Programm weiterverwendet, muss sie durch eigene Bilder und Kennzeichen ersetzen oder eine gesonderte Erlaubnis einholen.
+
+**Drittanbieter:** QuestPDF besitzt eigene Lizenzbedingungen (Community-/Professional-/Enterprise-Modell), die unabhängig von unserer MIT-Lizenz gelten. Auch für Newtonsoft.Json gelten dessen eigene Bedingungen. Details und vollständiger MIT-Text: [LICENSE.md](LICENSE.md).
 
 Siehe [CHANGELOG.md](CHANGELOG.md) und [LICENSE.md](LICENSE.md).
